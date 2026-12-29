@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#11191b">
+<title>VICE / NIGHT RUN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game"><div id="world"></div><div class="vignette"></div><div class="grain"></div>
+<header class="topbar"><div class="brand"><span class="brand-mark">V</span><span>VICE CITY <i>///</i> 1988</span></div><div class="top-center"><span class="live-dot"></span> LIVE WORLD <span class="top-divider">/</span><span id="clock">21:14</span></div><button id="soundBtn" class="sound-btn" aria-label="Toggle sound">♫ <span>SOUND OFF</span></button></header>
+<section class="mission-panel"><div class="eyebrow"><span class="mission-dot"></span> <span id="chapter">PROLOGUE · 01</span><span class="story-status">ACTIVE</span></div><h1 id="missionTitle">A LONG WAY<br><em>HOME</em></h1><p id="missionText">Find the car on Ocean Drive. Lucia's waiting.</p><div class="objective"><span class="objective-icon">◎</span><span id="objectiveText">Get to the car</span></div><div class="mission-progress"><span id="progressBar"></span></div><div class="mission-foot"><span>THE NIGHT SHIFT</span><span id="progressLabel">01 <b>/</b> 04</span></div></section>
+<div class="location"><span class="location-pin">⌖</span><span><b id="district">OCEAN BEACH</b><small>VICE CITY, LEONIDA</small></span></div>
+<div class="toast" id="toast"></div>
+<div class="prompt" id="prompt"><kbd>E</kbd><span id="promptText">ENTER VEHICLE</span></div>
+<div class="crosshair"><span></span></div>
+<section class="bottom-left"><div class="character-switch"><button id="switchBtn"><span class="switch-key">Q</span><span class="char-avatars"><i class="avatar jason">J</i><i class="avatar lucia">L</i></span><span class="switch-copy"><small>SWITCH CHARACTER</small><b id="activeName">JASON</b></span><span class="swap">⇄</span></button></div><div class="status"><div class="status-row"><span>STAMINA</span><span id="staminaNum">100</span></div><div class="status-bar"><i id="staminaBar"></i></div></div></section>
+<div class="vehicle-hud" id="vehicleHud"><div class="speed"><b id="speedNum">000</b><small>KM/H</small></div><div class="vehicle-info"><b id="vehicleName">BRAVADO GAUNTLET</b><span><i></i> ENGINE ON</span></div><div class="gear">D</div></div>
+<section class="map-card"><canvas id="map" width="176" height="176"></canvas><div class="map-label">VICE CITY <span>↗</span></div><div class="map-coords" id="coords">25°46' N&nbsp; 80°11' W</div></section>
+<div class="weather"><span id="weatherIcon">☾</span><span><b id="weatherName">CLEAR</b><small id="temperature">27° · NIGHT</small></span></div>
+<div class="controls-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVE</span><kbd>SHIFT</kbd><span>RUN</span><kbd>SPACE</kbd><span>JUMP</span><kbd>E</kbd><span>INTERACT</span></div>
+<div class="touch-controls" id="touchControls"><div class="touch-dpad"><button data-key="KeyW">▲</button><div><button data-key="KeyA">◀</button><button data-key="KeyS">▼</button><button data-key="KeyD">▶</button></div></div><div class="touch-actions"><button data-key="ShiftLeft">RUN</button><button data-action="interact">E</button><button data-action="switch">SWAP</button></div></div>
+<div class="chapter-flash" id="chapterFlash"><span>VICE CITY</span><b>THE NIGHT SHIFT</b><small>OCEAN BEACH · 9:14 PM</small></div>
+</main><script type="module" src="game.js"></script></body></html>
