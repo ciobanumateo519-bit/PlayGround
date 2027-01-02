@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Iron Frontier</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="map"></canvas>
+<div id="stars"></div>
+<header class="hud">
+  <div class="brand"><span class="shield">◆</span><b>7088</b><em id="income">+26</em></div>
+  <div class="brand"><span class="crown">♟</span><b id="population">78%</b></div>
+</header>
+<div class="date-pill"><span class="weather">✹</span><b id="dateLabel">24 FEBRUARY, 11:00</b></div>
+
+<button id="playBtn" class="play"><span id="playIcon">▶</span></button>
+<div class="speed" id="speedLabel">2×</div>
+
+<nav class="rail">
+  <button class="railBtn active" data-tab="army" title="Army"><span>♟</span></button>
+  <button class="railBtn" data-tab="economy" title="Economy"><span>◉</span></button>
+  <button class="railBtn" data-tab="fortify" title="Fortify"><span>⌂</span></button>
+  <button class="railBtn" data-tab="menu" title="Menu"><span>✦</span></button>
+</nav>
+
+<section class="panel" id="panel">
+  <div class="panelHead">
+    <div class="nation"><span class="flag"><i></i></span><b id="nationName">Northgard</b></div>
+    <button id="closePanel" class="close">×</button>
+  </div>
+  <div class="tabs">
+    <button data-category="overview">Overview</button><button data-category="policy">Policy</button><button data-category="tax">Taxes</button>
+    <button data-category="army" class="selected">Army</button><button data-category="defense">Defense</button><button data-category="tech">Development</button>
+  </div>
+  <div class="panelBody">
+    <div class="panelTitle"><button id="backBtn">‹</button><b id="categoryTitle">Army</b><span id="level">0 of 7</span></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<div id="toast"></div>
+<script src="game.js"></script>
+</body>
+</html>
